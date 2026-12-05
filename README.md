@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Rain%20%E2%98%94&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Backend%20%2F%20Cloud%20%2F%20Full%20Stack%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Rain&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Backend%20%2F%20Cloud%20%2F%20Full%20Stack%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Header" />
 
 <a href="https://github.com/Rainnnnnnnn-maker">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&width=560&lines=Building+cloud-native+APIs+%26+web+apps;Python+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+TypeScript;AWS+%C2%B7+Azure+%C2%B7+Cloudflare+%C2%B7+Vercel" alt="Typing SVG" />
